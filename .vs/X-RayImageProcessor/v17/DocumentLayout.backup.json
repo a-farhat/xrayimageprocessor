@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\git\\X-RayImageProcessor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|c:\\git\\x-rayimageprocessor\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|c:\\git\\x-rayimageprocessor\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|c:\\git\\x-rayimageprocessor\\controllers\\pythontestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|solutionrelative:controllers\\pythontestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|c:\\git\\x-rayimageprocessor\\python\\analyze_xray.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|solutionrelative:python\\analyze_xray.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|c:\\git\\x-rayimageprocessor\\python\\test_xray_libs.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|solutionrelative:python\\test_xray_libs.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|c:\\git\\x-rayimageprocessor\\views\\pythontest\\torchcheck.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|solutionrelative:views\\pythontest\\torchcheck.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|c:\\git\\x-rayimageprocessor\\views\\pythontest\\torchcheck.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|solutionrelative:views\\pythontest\\torchcheck.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|c:\\git\\x-rayimageprocessor\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|c:\\git\\x-rayimageprocessor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A04066B6-319B-4B95-AE7C-D946AEA70BBC}|XrayProcessor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\git\\X-RayImageProcessor\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\git\\X-RayImageProcessor\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T19:44:39.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\git\\X-RayImageProcessor\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\git\\X-RayImageProcessor\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T20:50:03.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "test_xray_libs.py",
+              "DocumentMoniker": "C:\\git\\X-RayImageProcessor\\python\\test_xray_libs.py",
+              "RelativeDocumentMoniker": "python\\test_xray_libs.py",
+              "ToolTip": "C:\\git\\X-RayImageProcessor\\python\\test_xray_libs.py",
+              "RelativeToolTip": "python\\test_xray_libs.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-03T20:44:17.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TorchCheck.cshtml.cs",
+              "DocumentMoniker": "C:\\git\\X-RayImageProcessor\\Views\\PythonTest\\TorchCheck.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\PythonTest\\TorchCheck.cshtml.cs",
+              "ToolTip": "C:\\git\\X-RayImageProcessor\\Views\\PythonTest\\TorchCheck.cshtml.cs",
+              "RelativeToolTip": "Views\\PythonTest\\TorchCheck.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T20:27:08.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TorchCheck.cshtml",
+              "DocumentMoniker": "C:\\git\\X-RayImageProcessor\\Views\\PythonTest\\TorchCheck.cshtml",
+              "RelativeDocumentMoniker": "Views\\PythonTest\\TorchCheck.cshtml",
+              "ToolTip": "C:\\git\\X-RayImageProcessor\\Views\\PythonTest\\TorchCheck.cshtml",
+              "RelativeToolTip": "Views\\PythonTest\\TorchCheck.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T20:26:27.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PythonTestController.cs",
+              "DocumentMoniker": "C:\\git\\X-RayImageProcessor\\Controllers\\PythonTestController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PythonTestController.cs",
+              "ToolTip": "C:\\git\\X-RayImageProcessor\\Controllers\\PythonTestController.cs",
+              "RelativeToolTip": "Controllers\\PythonTestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T20:25:09.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "analyze_xray.py",
+              "DocumentMoniker": "C:\\git\\X-RayImageProcessor\\python\\analyze_xray.py",
+              "RelativeDocumentMoniker": "python\\analyze_xray.py",
+              "ToolTip": "C:\\git\\X-RayImageProcessor\\python\\analyze_xray.py",
+              "RelativeToolTip": "python\\analyze_xray.py",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-14T19:23:03.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\git\\X-RayImageProcessor\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\git\\X-RayImageProcessor\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:20:42.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\git\\X-RayImageProcessor\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\git\\X-RayImageProcessor\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T19:20:19.354Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

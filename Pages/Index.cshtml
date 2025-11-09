@@ -1,0 +1,24 @@
+﻿@page
+@model XRayImageProcessor.Pages.AnalyzeXrayModel
+@{
+    ViewData["Title"] = "X-ray Processor";
+}
+
+<div class="container mx-auto max-w-xl mt-10 text-center">
+    <h1 class="text-3xl font-bold mb-4">X-ray Image Processor</h1>
+    <p class="text-gray-600 mb-6">Upload a chest X-ray to analyze possible findings.</p>
+
+    <form method="post" enctype="multipart/form-data" class="mb-6">
+        <input type="file" name="UploadedImage" accept="image/*" required class="block mx-auto mb-4" />
+        <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition">
+            Analyze Image
+        </button>
+    </form>
+
+    @if (Model.ResultMessage != null)
+    {
+        <div class="mt-4 p-4 bg-gray-100 rounded text-gray-800 text-left">
+            <strong>Results:</strong> @Model.ResultMessage
+        </div>
+    }
+</div>

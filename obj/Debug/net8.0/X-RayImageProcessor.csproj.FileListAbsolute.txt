@@ -1,0 +1,8 @@
+C:\git\X-RayImageProcessor\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\git\X-RayImageProcessor\obj\Debug\net8.0\X-RayImageProcessor.GeneratedMSBuildEditorConfig.editorconfig
+C:\git\X-RayImageProcessor\obj\Debug\net8.0\X-RayImageProcessor.AssemblyInfoInputs.cache
+C:\git\X-RayImageProcessor\obj\Debug\net8.0\X-RayImageProcessor.AssemblyInfo.cs
+C:\git\X-RayImageProcessor\obj\Debug\net8.0\X-RayImageProcessor.csproj.CoreCompileInputs.cache
+C:\git\X-RayImageProcessor\obj\Debug\net8.0\X-RayImageProcessor.MvcApplicationPartsAssemblyInfo.cache
+C:\git\X-RayImageProcessor\obj\Debug\net8.0\X-RayImageProcessor.RazorAssemblyInfo.cache
+C:\git\X-RayImageProcessor\obj\Debug\net8.0\X-RayImageProcessor.RazorAssemblyInfo.cs
